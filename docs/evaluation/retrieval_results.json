@@ -1,0 +1,1307 @@
+{
+ "evaluated_at": "2026-10-24T09:19:21+00:00",
+ "protocol": {
+  "caption_selection": "first annotation per image in official JSON order",
+  "demo_relevance": "category co-occurrence proxy; attributes and relations not evaluated",
+  "device": "cpu"
+ },
+ "model": "openai/clip-vit-base-patch32@3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268",
+ "dataset": {
+  "name": "COCO 2017 val",
+  "n_images": 5000,
+  "n_annotated": 5000,
+  "index_created_at": "2026-10-24T09:16:53+00:00"
+ },
+ "demo_queries": [
+  {
+   "query": "a person riding a bicycle",
+   "rule": "bicycle AND person",
+   "note": "co-occurrence, 'riding' not annotated",
+   "n_relevant": 122,
+   "random_precision": 0.0244,
+   "P@1": 1.0,
+   "P@5": 0.8,
+   "P@10": 0.7,
+   "AP": 0.2444232650477368,
+   "top5": [
+    {
+     "path": "000000210299.jpg",
+     "relevant": true
+    },
+    {
+     "path": "000000380706.jpg",
+     "relevant": false
+    },
+    {
+     "path": "000000144333.jpg",
+     "relevant": true
+    },
+    {
+     "path": "000000038829.jpg",
+     "relevant": true
+    },
+    {
+     "path": "000000289343.jpg",
+     "relevant": true
+    }
+   ]
+  },
+  {
+   "query": "a dog on grass",
+   "rule": "dog",
+   "note": "grass not annotated (instances only)",
+   "n_relevant": 177,
+   "random_precision": 0.0354,
+   "P@1": 1.0,
+   "P@5": 0.6,
+   "P@10": 0.5,
+   "AP": 0.35756519788092345,
+   "top5": [
+    {
+     "path": "000000225184.jpg",
+     "relevant": true
+    },
+    {
+     "path": "000000023937.jpg",
+     "relevant": false
+    },
+    {
+     "path": "000000366611.jpg",
+     "relevant": true
+    },
+    {
+     "path": "000000158548.jpg",
+     "relevant": false
+    },
+    {
+     "path": "000000464522.jpg",
+     "relevant": true
+    }
+   ]
+  },
+  {
+   "query": "a red car",
+   "rule": "car",
+   "note": "color not annotated",
+   "n_relevant": 535,
+   "random_precision": 0.107,
+   "P@1": 1.0,
+   "P@5": 0.6,
+   "P@10": 0.6,
+   "AP": 0.3450916265192191,
+   "top5": [
+    {
+     "path": "000000284725.jpg",
+     "relevant": true
+    },
+    {
+     "path": "000000041633.jpg",
+     "relevant": true
+    },
+    {
+     "path": "000000009769.jpg",
+     "relevant": false
+    },
+    {
+     "path": "000000543043.jpg",
+     "relevant": true
+    },
+    {
+     "path": "000000304180.jpg",
+     "relevant": false
+    }
+   ]
+  },
+  {
+   "query": "a person drinking coffee",
+   "rule": "cup AND person",
+   "note": "cup as proxy for coffee, action not annotated",
+   "n_relevant": 217,
+   "random_precision": 0.0434,
+   "P@1": 1.0,
+   "P@5": 0.6,
+   "P@10": 0.3,
+   "AP": 0.1286405515544983,
+   "top5": [
+    {
+     "path": "000000035682.jpg",
+     "relevant": true
+    },
+    {
+     "path": "000000314177.jpg",
+     "relevant": false
+    },
+    {
+     "path": "000000562843.jpg",
+     "relevant": false
+    },
+    {
+     "path": "000000488166.jpg",
+     "relevant": true
+    },
+    {
+     "path": "000000285047.jpg",
+     "relevant": true
+    }
+   ]
+  },
+  {
+   "query": "people playing sports",
+   "rule": "person AND ANY(baseball bat, baseball glove, frisbee, kite, skateboard, skis, snowboard, sports ball, surfboard, tennis racket)",
+   "note": "person + any sports equipment",
+   "n_relevant": 894,
+   "random_precision": 0.1788,
+   "P@1": 1.0,
+   "P@5": 1.0,
+   "P@10": 1.0,
+   "AP": 0.6837967473944147,
+   "top5": [
+    {
+     "path": "000000292225.jpg",
+     "relevant": true
+    },
+    {
+     "path": "000000468632.jpg",
+     "relevant": true
+    },
+    {
+     "path": "000000163057.jpg",
+     "relevant": true
+    },
+    {
+     "path": "000000193245.jpg",
+     "relevant": true
+    },
+    {
+     "path": "000000407868.jpg",
+     "relevant": true
+    }
+   ]
+  },
+  {
+   "query": "a cat sitting indoors",
+   "rule": "cat",
+   "note": "'indoors' not annotated",
+   "n_relevant": 184,
+   "random_precision": 0.0368,
+   "P@1": 1.0,
+   "P@5": 1.0,
+   "P@10": 1.0,
+   "AP": 0.8432119195166337,
+   "top5": [
+    {
+     "path": "000000177015.jpg",
+     "relevant": true
+    },
+    {
+     "path": "000000491216.jpg",
+     "relevant": true
+    },
+    {
+     "path": "000000106389.jpg",
+     "relevant": true
+    },
+    {
+     "path": "000000243344.jpg",
+     "relevant": true
+    },
+    {
+     "path": "000000231831.jpg",
+     "relevant": true
+    }
+   ]
+  },
+  {
+   "query": "a giraffe standing next to a tree",
+   "rule": "giraffe",
+   "note": "tree not annotated",
+   "n_relevant": 101,
+   "random_precision": 0.0202,
+   "P@1": 1.0,
+   "P@5": 1.0,
+   "P@10": 1.0,
+   "AP": 0.9312992195032115,
+   "top5": [
+    {
+     "path": "000000485895.jpg",
+     "relevant": true
+    },
+    {
+     "path": "000000134689.jpg",
+     "relevant": true
+    },
+    {
+     "path": "000000217614.jpg",
+     "relevant": true
+    },
+    {
+     "path": "000000212895.jpg",
+     "relevant": true
+    },
+    {
+     "path": "000000480842.jpg",
+     "relevant": true
+    }
+   ]
+  },
+  {
+   "query": "a pizza on a table",
+   "rule": "dining table AND pizza",
+   "note": "co-occurrence, 'on' not annotated",
+   "n_relevant": 77,
+   "random_precision": 0.0154,
+   "P@1": 1.0,
+   "P@5": 0.6,
+   "P@10": 0.7,
+   "AP": 0.5276793006627383,
+   "top5": [
+    {
+     "path": "000000047112.jpg",
+     "relevant": true
+    },
+    {
+     "path": "000000329455.jpg",
+     "relevant": true
+    },
+    {
+     "path": "000000236412.jpg",
+     "relevant": false
+    },
+    {
+     "path": "000000116208.jpg",
+     "relevant": true
+    },
+    {
+     "path": "000000172571.jpg",
+     "relevant": false
+    }
+   ]
+  },
+  {
+   "query": "an airplane flying in the sky",
+   "rule": "airplane",
+   "note": "'flying' not annotated",
+   "n_relevant": 97,
+   "random_precision": 0.0194,
+   "P@1": 1.0,
+   "P@5": 1.0,
+   "P@10": 0.9,
+   "AP": 0.6060172576832745,
+   "top5": [
+    {
+     "path": "000000567432.jpg",
+     "relevant": true
+    },
+    {
+     "path": "000000379453.jpg",
+     "relevant": true
+    },
+    {
+     "path": "000000187745.jpg",
+     "relevant": true
+    },
+    {
+     "path": "000000110359.jpg",
+     "relevant": true
+    },
+    {
+     "path": "000000101787.jpg",
+     "relevant": true
+    }
+   ]
+  },
+  {
+   "query": "a laptop on a desk",
+   "rule": "laptop",
+   "note": "desk not annotated",
+   "n_relevant": 183,
+   "random_precision": 0.0366,
+   "P@1": 1.0,
+   "P@5": 0.8,
+   "P@10": 0.8,
+   "AP": 0.6527213590448874,
+   "top5": [
+    {
+     "path": "000000063602.jpg",
+     "relevant": true
+    },
+    {
+     "path": "000000248631.jpg",
+     "relevant": true
+    },
+    {
+     "path": "000000570782.jpg",
+     "relevant": true
+    },
+    {
+     "path": "000000324715.jpg",
+     "relevant": true
+    },
+    {
+     "path": "000000409630.jpg",
+     "relevant": false
+    }
+   ]
+  },
+  {
+   "query": "a train at a station",
+   "rule": "train",
+   "note": "station not annotated",
+   "n_relevant": 157,
+   "random_precision": 0.0314,
+   "P@1": 1.0,
+   "P@5": 1.0,
+   "P@10": 1.0,
+   "AP": 0.8441134077563932,
+   "top5": [
+    {
+     "path": "000000129135.jpg",
+     "relevant": true
+    },
+    {
+     "path": "000000482585.jpg",
+     "relevant": true
+    },
+    {
+     "path": "000000441553.jpg",
+     "relevant": true
+    },
+    {
+     "path": "000000050165.jpg",
+     "relevant": true
+    },
+    {
+     "path": "000000184321.jpg",
+     "relevant": true
+    }
+   ]
+  },
+  {
+   "query": "a bowl of fruit",
+   "rule": "bowl AND ANY(apple, banana, orange)",
+   "note": "bowl + banana/apple/orange",
+   "n_relevant": 67,
+   "random_precision": 0.0134,
+   "P@1": 1.0,
+   "P@5": 0.6,
+   "P@10": 0.6,
+   "AP": 0.24897782780046343,
+   "top5": [
+    {
+     "path": "000000050896.jpg",
+     "relevant": true
+    },
+    {
+     "path": "000000136772.jpg",
+     "relevant": true
+    },
+    {
+     "path": "000000409424.jpg",
+     "relevant": false
+    },
+    {
+     "path": "000000189078.jpg",
+     "relevant": false
+    },
+    {
+     "path": "000000191761.jpg",
+     "relevant": true
+    }
+   ]
+  },
+  {
+   "query": "a man holding a surfboard",
+   "rule": "person AND surfboard",
+   "note": "'holding' not annotated",
+   "n_relevant": 142,
+   "random_precision": 0.0284,
+   "P@1": 1.0,
+   "P@5": 1.0,
+   "P@10": 0.9,
+   "AP": 0.8396117323061864,
+   "top5": [
+    {
+     "path": "000000052507.jpg",
+     "relevant": true
+    },
+    {
+     "path": "000000193674.jpg",
+     "relevant": true
+    },
+    {
+     "path": "000000187362.jpg",
+     "relevant": true
+    },
+    {
+     "path": "000000529939.jpg",
+     "relevant": true
+    },
+    {
+     "path": "000000220584.jpg",
+     "relevant": true
+    }
+   ]
+  },
+  {
+   "query": "a clock on a tower",
+   "rule": "clock",
+   "note": "tower not annotated",
+   "n_relevant": 204,
+   "random_precision": 0.0408,
+   "P@1": 1.0,
+   "P@5": 1.0,
+   "P@10": 1.0,
+   "AP": 0.5727841981839873,
+   "top5": [
+    {
+     "path": "000000392228.jpg",
+     "relevant": true
+    },
+    {
+     "path": "000000295797.jpg",
+     "relevant": true
+    },
+    {
+     "path": "000000455352.jpg",
+     "relevant": true
+    },
+    {
+     "path": "000000308193.jpg",
+     "relevant": true
+    },
+    {
+     "path": "000000541952.jpg",
+     "relevant": true
+    }
+   ]
+  },
+  {
+   "query": "a kitchen with an oven",
+   "rule": "oven",
+   "note": "kitchen not annotated",
+   "n_relevant": 115,
+   "random_precision": 0.023,
+   "P@1": 1.0,
+   "P@5": 1.0,
+   "P@10": 0.8,
+   "AP": 0.6091028351093928,
+   "top5": [
+    {
+     "path": "000000040471.jpg",
+     "relevant": true
+    },
+    {
+     "path": "000000136466.jpg",
+     "relevant": true
+    },
+    {
+     "path": "000000292060.jpg",
+     "relevant": true
+    },
+    {
+     "path": "000000485424.jpg",
+     "relevant": true
+    },
+    {
+     "path": "000000530836.jpg",
+     "relevant": true
+    }
+   ]
+  },
+  {
+   "query": "a person skiing down a snowy slope",
+   "rule": "person AND skis",
+   "note": "slope not annotated",
+   "n_relevant": 120,
+   "random_precision": 0.024,
+   "P@1": 1.0,
+   "P@5": 1.0,
+   "P@10": 0.8,
+   "AP": 0.7664222451058132,
+   "top5": [
+    {
+     "path": "000000314709.jpg",
+     "relevant": true
+    },
+    {
+     "path": "000000099242.jpg",
+     "relevant": true
+    },
+    {
+     "path": "000000090956.jpg",
+     "relevant": true
+    },
+    {
+     "path": "000000301563.jpg",
+     "relevant": true
+    },
+    {
+     "path": "000000096825.jpg",
+     "relevant": true
+    }
+   ]
+  },
+  {
+   "query": "a teddy bear",
+   "rule": "teddy bear",
+   "note": "exact",
+   "n_relevant": 94,
+   "random_precision": 0.0188,
+   "P@1": 0.0,
+   "P@5": 0.8,
+   "P@10": 0.9,
+   "AP": 0.4919310951065508,
+   "top5": [
+    {
+     "path": "000000307658.jpg",
+     "relevant": false
+    },
+    {
+     "path": "000000534601.jpg",
+     "relevant": true
+    },
+    {
+     "path": "000000410880.jpg",
+     "relevant": true
+    },
+    {
+     "path": "000000409268.jpg",
+     "relevant": true
+    },
+    {
+     "path": "000000175443.jpg",
+     "relevant": true
+    }
+   ]
+  },
+  {
+   "query": "a stop sign on a street",
+   "rule": "stop sign",
+   "note": "street not annotated",
+   "n_relevant": 69,
+   "random_precision": 0.0138,
+   "P@1": 1.0,
+   "P@5": 1.0,
+   "P@10": 1.0,
+   "AP": 0.5662236504944765,
+   "top5": [
+    {
+     "path": "000000011122.jpg",
+     "relevant": true
+    },
+    {
+     "path": "000000571008.jpg",
+     "relevant": true
+    },
+    {
+     "path": "000000091619.jpg",
+     "relevant": true
+    },
+    {
+     "path": "000000191471.jpg",
+     "relevant": true
+    },
+    {
+     "path": "000000000724.jpg",
+     "relevant": true
+    }
+   ]
+  }
+ ],
+ "categories": [
+  {
+   "category": "airplane",
+   "n_relevant": 97,
+   "AP": 0.8833472597349805,
+   "P@10": 0.9,
+   "R-precision": 0.865979381443299
+  },
+  {
+   "category": "apple",
+   "n_relevant": 76,
+   "AP": 0.21424927476500497,
+   "P@10": 0.4,
+   "R-precision": 0.2894736842105263
+  },
+  {
+   "category": "backpack",
+   "n_relevant": 228,
+   "AP": 0.09752604122850152,
+   "P@10": 0.3,
+   "R-precision": 0.13157894736842105
+  },
+  {
+   "category": "banana",
+   "n_relevant": 103,
+   "AP": 0.6023929436202748,
+   "P@10": 1.0,
+   "R-precision": 0.5825242718446602
+  },
+  {
+   "category": "baseball bat",
+   "n_relevant": 97,
+   "AP": 0.7075826104257109,
+   "P@10": 1.0,
+   "R-precision": 0.6494845360824743
+  },
+  {
+   "category": "baseball glove",
+   "n_relevant": 100,
+   "AP": 0.7236279795934476,
+   "P@10": 1.0,
+   "R-precision": 0.69
+  },
+  {
+   "category": "bear",
+   "n_relevant": 49,
+   "AP": 0.8800796520055983,
+   "P@10": 1.0,
+   "R-precision": 0.7755102040816326
+  },
+  {
+   "category": "bed",
+   "n_relevant": 149,
+   "AP": 0.653374256571361,
+   "P@10": 1.0,
+   "R-precision": 0.6241610738255033
+  },
+  {
+   "category": "bench",
+   "n_relevant": 235,
+   "AP": 0.4265710252656522,
+   "P@10": 1.0,
+   "R-precision": 0.425531914893617
+  },
+  {
+   "category": "bicycle",
+   "n_relevant": 149,
+   "AP": 0.38068241461305885,
+   "P@10": 1.0,
+   "R-precision": 0.38926174496644295
+  },
+  {
+   "category": "bird",
+   "n_relevant": 125,
+   "AP": 0.6090306691096994,
+   "P@10": 0.9,
+   "R-precision": 0.608
+  },
+  {
+   "category": "boat",
+   "n_relevant": 121,
+   "AP": 0.7304188001651937,
+   "P@10": 1.0,
+   "R-precision": 0.6942148760330579
+  },
+  {
+   "category": "book",
+   "n_relevant": 230,
+   "AP": 0.2237869054219578,
+   "P@10": 0.9,
+   "R-precision": 0.2391304347826087
+  },
+  {
+   "category": "bottle",
+   "n_relevant": 379,
+   "AP": 0.11596259835771561,
+   "P@10": 0.2,
+   "R-precision": 0.16094986807387862
+  },
+  {
+   "category": "bowl",
+   "n_relevant": 314,
+   "AP": 0.18766934192339776,
+   "P@10": 0.8,
+   "R-precision": 0.21656050955414013
+  },
+  {
+   "category": "broccoli",
+   "n_relevant": 71,
+   "AP": 0.5663625241261865,
+   "P@10": 1.0,
+   "R-precision": 0.5492957746478874
+  },
+  {
+   "category": "bus",
+   "n_relevant": 189,
+   "AP": 0.7537073218235256,
+   "P@10": 1.0,
+   "R-precision": 0.6772486772486772
+  },
+  {
+   "category": "cake",
+   "n_relevant": 124,
+   "AP": 0.6276682658375092,
+   "P@10": 1.0,
+   "R-precision": 0.6129032258064516
+  },
+  {
+   "category": "car",
+   "n_relevant": 535,
+   "AP": 0.36143012990205076,
+   "P@10": 0.6,
+   "R-precision": 0.405607476635514
+  },
+  {
+   "category": "carrot",
+   "n_relevant": 81,
+   "AP": 0.2790907307273167,
+   "P@10": 0.8,
+   "R-precision": 0.30864197530864196
+  },
+  {
+   "category": "cat",
+   "n_relevant": 184,
+   "AP": 0.8883288646614197,
+   "P@10": 1.0,
+   "R-precision": 0.842391304347826
+  },
+  {
+   "category": "cell phone",
+   "n_relevant": 214,
+   "AP": 0.31079032444179727,
+   "P@10": 0.9,
+   "R-precision": 0.32710280373831774
+  },
+  {
+   "category": "chair",
+   "n_relevant": 580,
+   "AP": 0.19407500980949527,
+   "P@10": 0.4,
+   "R-precision": 0.23620689655172414
+  },
+  {
+   "category": "clock",
+   "n_relevant": 204,
+   "AP": 0.564550902805098,
+   "P@10": 1.0,
+   "R-precision": 0.5343137254901961
+  },
+  {
+   "category": "couch",
+   "n_relevant": 195,
+   "AP": 0.38897243851706514,
+   "P@10": 0.8,
+   "R-precision": 0.4205128205128205
+  },
+  {
+   "category": "cow",
+   "n_relevant": 87,
+   "AP": 0.7251621725389418,
+   "P@10": 0.9,
+   "R-precision": 0.6896551724137931
+  },
+  {
+   "category": "cup",
+   "n_relevant": 390,
+   "AP": 0.13194292377340897,
+   "P@10": 0.4,
+   "R-precision": 0.18461538461538463
+  },
+  {
+   "category": "dining table",
+   "n_relevant": 501,
+   "AP": 0.4082150736814265,
+   "P@10": 0.7,
+   "R-precision": 0.4411177644710579
+  },
+  {
+   "category": "dog",
+   "n_relevant": 177,
+   "AP": 0.6604093459604643,
+   "P@10": 1.0,
+   "R-precision": 0.6384180790960452
+  },
+  {
+   "category": "donut",
+   "n_relevant": 62,
+   "AP": 0.5451136547484325,
+   "P@10": 0.9,
+   "R-precision": 0.5806451612903226
+  },
+  {
+   "category": "elephant",
+   "n_relevant": 89,
+   "AP": 0.929810138227104,
+   "P@10": 1.0,
+   "R-precision": 0.8651685393258427
+  },
+  {
+   "category": "fire hydrant",
+   "n_relevant": 86,
+   "AP": 0.6804604945452609,
+   "P@10": 1.0,
+   "R-precision": 0.627906976744186
+  },
+  {
+   "category": "fork",
+   "n_relevant": 155,
+   "AP": 0.11293614092388449,
+   "P@10": 0.1,
+   "R-precision": 0.18064516129032257
+  },
+  {
+   "category": "frisbee",
+   "n_relevant": 84,
+   "AP": 0.6356323957433616,
+   "P@10": 1.0,
+   "R-precision": 0.5476190476190477
+  },
+  {
+   "category": "giraffe",
+   "n_relevant": 101,
+   "AP": 0.9539751347615902,
+   "P@10": 1.0,
+   "R-precision": 0.900990099009901
+  },
+  {
+   "category": "hair drier",
+   "n_relevant": 9,
+   "AP": 0.29145795470738256,
+   "P@10": 0.3,
+   "R-precision": 0.3333333333333333
+  },
+  {
+   "category": "handbag",
+   "n_relevant": 292,
+   "AP": 0.11812201861352147,
+   "P@10": 0.2,
+   "R-precision": 0.1541095890410959
+  },
+  {
+   "category": "horse",
+   "n_relevant": 128,
+   "AP": 0.595986472192227,
+   "P@10": 0.8,
+   "R-precision": 0.5703125
+  },
+  {
+   "category": "hot dog",
+   "n_relevant": 51,
+   "AP": 0.5356524241519515,
+   "P@10": 1.0,
+   "R-precision": 0.49019607843137253
+  },
+  {
+   "category": "keyboard",
+   "n_relevant": 106,
+   "AP": 0.46629912446692706,
+   "P@10": 0.9,
+   "R-precision": 0.4811320754716981
+  },
+  {
+   "category": "kite",
+   "n_relevant": 91,
+   "AP": 0.8767642685620662,
+   "P@10": 1.0,
+   "R-precision": 0.7692307692307693
+  },
+  {
+   "category": "knife",
+   "n_relevant": 181,
+   "AP": 0.06556477414756201,
+   "P@10": 0.2,
+   "R-precision": 0.09944751381215469
+  },
+  {
+   "category": "laptop",
+   "n_relevant": 183,
+   "AP": 0.6001431452761534,
+   "P@10": 0.9,
+   "R-precision": 0.6174863387978142
+  },
+  {
+   "category": "microwave",
+   "n_relevant": 54,
+   "AP": 0.3007011445081537,
+   "P@10": 0.6,
+   "R-precision": 0.3333333333333333
+  },
+  {
+   "category": "motorcycle",
+   "n_relevant": 159,
+   "AP": 0.7196413774396652,
+   "P@10": 1.0,
+   "R-precision": 0.6792452830188679
+  },
+  {
+   "category": "mouse",
+   "n_relevant": 88,
+   "AP": 0.11553869087432603,
+   "P@10": 0.4,
+   "R-precision": 0.13636363636363635
+  },
+  {
+   "category": "orange",
+   "n_relevant": 85,
+   "AP": 0.3831221924137672,
+   "P@10": 1.0,
+   "R-precision": 0.4117647058823529
+  },
+  {
+   "category": "oven",
+   "n_relevant": 115,
+   "AP": 0.3769063518365027,
+   "P@10": 0.6,
+   "R-precision": 0.4260869565217391
+  },
+  {
+   "category": "parking meter",
+   "n_relevant": 37,
+   "AP": 0.2767085922238513,
+   "P@10": 0.7,
+   "R-precision": 0.35135135135135137
+  },
+  {
+   "category": "person",
+   "n_relevant": 2693,
+   "AP": 0.6853690947921866,
+   "P@10": 1.0,
+   "R-precision": 0.623839584106944
+  },
+  {
+   "category": "pizza",
+   "n_relevant": 153,
+   "AP": 0.8029548778593466,
+   "P@10": 1.0,
+   "R-precision": 0.738562091503268
+  },
+  {
+   "category": "potted plant",
+   "n_relevant": 172,
+   "AP": 0.12947385747512022,
+   "P@10": 0.2,
+   "R-precision": 0.16279069767441862
+  },
+  {
+   "category": "refrigerator",
+   "n_relevant": 101,
+   "AP": 0.5362142004853803,
+   "P@10": 1.0,
+   "R-precision": 0.5148514851485149
+  },
+  {
+   "category": "remote",
+   "n_relevant": 145,
+   "AP": 0.2189469387894981,
+   "P@10": 0.6,
+   "R-precision": 0.2689655172413793
+  },
+  {
+   "category": "sandwich",
+   "n_relevant": 98,
+   "AP": 0.482896150411033,
+   "P@10": 1.0,
+   "R-precision": 0.4897959183673469
+  },
+  {
+   "category": "scissors",
+   "n_relevant": 28,
+   "AP": 0.3893987723095781,
+   "P@10": 0.8,
+   "R-precision": 0.39285714285714285
+  },
+  {
+   "category": "sheep",
+   "n_relevant": 65,
+   "AP": 0.8407301376000603,
+   "P@10": 1.0,
+   "R-precision": 0.7692307692307693
+  },
+  {
+   "category": "sink",
+   "n_relevant": 187,
+   "AP": 0.5207711244867108,
+   "P@10": 0.9,
+   "R-precision": 0.5240641711229946
+  },
+  {
+   "category": "skateboard",
+   "n_relevant": 127,
+   "AP": 0.8548485538655979,
+   "P@10": 0.9,
+   "R-precision": 0.7952755905511811
+  },
+  {
+   "category": "skis",
+   "n_relevant": 120,
+   "AP": 0.737108461964429,
+   "P@10": 0.9,
+   "R-precision": 0.725
+  },
+  {
+   "category": "snowboard",
+   "n_relevant": 49,
+   "AP": 0.531146608343321,
+   "P@10": 0.7,
+   "R-precision": 0.5102040816326531
+  },
+  {
+   "category": "spoon",
+   "n_relevant": 153,
+   "AP": 0.09959398728471831,
+   "P@10": 0.4,
+   "R-precision": 0.1111111111111111
+  },
+  {
+   "category": "sports ball",
+   "n_relevant": 169,
+   "AP": 0.37434540974496194,
+   "P@10": 0.5,
+   "R-precision": 0.4260355029585799
+  },
+  {
+   "category": "stop sign",
+   "n_relevant": 69,
+   "AP": 0.5740773998859107,
+   "P@10": 1.0,
+   "R-precision": 0.5362318840579711
+  },
+  {
+   "category": "suitcase",
+   "n_relevant": 105,
+   "AP": 0.5430219700370278,
+   "P@10": 0.9,
+   "R-precision": 0.5333333333333333
+  },
+  {
+   "category": "surfboard",
+   "n_relevant": 149,
+   "AP": 0.8239715585202442,
+   "P@10": 1.0,
+   "R-precision": 0.7986577181208053
+  },
+  {
+   "category": "teddy bear",
+   "n_relevant": 94,
+   "AP": 0.5473656482256767,
+   "P@10": 0.9,
+   "R-precision": 0.574468085106383
+  },
+  {
+   "category": "tennis racket",
+   "n_relevant": 167,
+   "AP": 0.9042472369259527,
+   "P@10": 1.0,
+   "R-precision": 0.8622754491017964
+  },
+  {
+   "category": "tie",
+   "n_relevant": 145,
+   "AP": 0.30499417043680377,
+   "P@10": 1.0,
+   "R-precision": 0.33793103448275863
+  },
+  {
+   "category": "toaster",
+   "n_relevant": 8,
+   "AP": 0.2662386000892118,
+   "P@10": 0.2,
+   "R-precision": 0.25
+  },
+  {
+   "category": "toilet",
+   "n_relevant": 149,
+   "AP": 0.8556716567457568,
+   "P@10": 1.0,
+   "R-precision": 0.7718120805369127
+  },
+  {
+   "category": "toothbrush",
+   "n_relevant": 34,
+   "AP": 0.37023934866487707,
+   "P@10": 0.6,
+   "R-precision": 0.4117647058823529
+  },
+  {
+   "category": "traffic light",
+   "n_relevant": 191,
+   "AP": 0.4547950386983343,
+   "P@10": 1.0,
+   "R-precision": 0.4607329842931937
+  },
+  {
+   "category": "train",
+   "n_relevant": 157,
+   "AP": 0.8890872560095516,
+   "P@10": 0.9,
+   "R-precision": 0.8343949044585988
+  },
+  {
+   "category": "truck",
+   "n_relevant": 250,
+   "AP": 0.34266463708379363,
+   "P@10": 0.9,
+   "R-precision": 0.368
+  },
+  {
+   "category": "tv",
+   "n_relevant": 207,
+   "AP": 0.2990485641361373,
+   "P@10": 0.6,
+   "R-precision": 0.3671497584541063
+  },
+  {
+   "category": "umbrella",
+   "n_relevant": 174,
+   "AP": 0.49806545129257357,
+   "P@10": 0.9,
+   "R-precision": 0.4827586206896552
+  },
+  {
+   "category": "vase",
+   "n_relevant": 137,
+   "AP": 0.38451485528776697,
+   "P@10": 1.0,
+   "R-precision": 0.40145985401459855
+  },
+  {
+   "category": "wine glass",
+   "n_relevant": 110,
+   "AP": 0.1853859594650243,
+   "P@10": 0.4,
+   "R-precision": 0.23636363636363636
+  },
+  {
+   "category": "zebra",
+   "n_relevant": 85,
+   "AP": 0.9611595068569588,
+   "P@10": 1.0,
+   "R-precision": 0.8823529411764706
+  }
+ ],
+ "category_mAP": 0.5035736415693062,
+ "category_mean_P@10": 0.79625,
+ "object_size": {
+  "small": {
+   "relevant": 5055,
+   "found_in_top_R": 1318,
+   "share": 0.2607319485657765
+  },
+  "medium": {
+   "relevant": 5790,
+   "found_in_top_R": 2837,
+   "share": 0.48998272884283245
+  },
+  "large": {
+   "relevant": 3786,
+   "found_in_top_R": 2913,
+   "share": 0.7694136291600634
+  }
+ },
+ "confusions": [
+  [
+   [
+    "backpack",
+    "suitcase"
+   ],
+   7
+  ],
+  [
+   [
+    "bottle",
+    "fire hydrant"
+   ],
+   6
+  ],
+  [
+   [
+    "potted plant",
+    "vase"
+   ],
+   5
+  ],
+  [
+   [
+    "toaster",
+    "oven"
+   ],
+   5
+  ],
+  [
+   [
+    "chair",
+    "bench"
+   ],
+   4
+  ],
+  [
+   [
+    "fork",
+    "dining table"
+   ],
+   4
+  ],
+  [
+   [
+    "fork",
+    "spoon"
+   ],
+   4
+  ],
+  [
+   [
+    "remote",
+    "cell phone"
+   ],
+   4
+  ],
+  [
+   [
+    "wine glass",
+    "vase"
+   ],
+   4
+  ],
+  [
+   [
+    "car",
+    "truck"
+   ],
+   3
+  ],
+  [
+   [
+    "fork",
+    "cup"
+   ],
+   3
+  ],
+  [
+   [
+    "handbag",
+    "cell phone"
+   ],
+   3
+  ],
+  [
+   [
+    "handbag",
+    "suitcase"
+   ],
+   3
+  ],
+  [
+   [
+    "knife",
+    "scissors"
+   ],
+   3
+  ],
+  [
+   [
+    "microwave",
+    "oven"
+   ],
+   3
+  ]
+ ],
+ "captions": {
+  "n_queries": 5000,
+  "R@1": 0.2874,
+  "R@5": 0.531,
+  "R@10": 0.6466,
+  "median_rank": 5.0,
+  "mean_rank": 27.6506
+ }
+}

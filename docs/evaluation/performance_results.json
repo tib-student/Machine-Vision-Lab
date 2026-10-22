@@ -1,0 +1,123 @@
+{
+ "hardware": {
+  "cpu": "Intel(R) Core(TM) Ultra 5 125H",
+  "logical_cores": 18,
+  "torch_threads": 4,
+  "cuda": false,
+  "torch": "2.8.0+cpu",
+  "python": "3.11.17",
+  "platform": "Windows-10-10.0.26300-SP0"
+ },
+ "measured_at": "2026-10-24T09:24:14+00:00",
+ "cold_start": {
+  "imports_s": 8.945815100000345,
+  "model_and_index_load_s": 0.8620983000000706,
+  "first_query_s": 0.1220205999998143,
+  "total_s": 9.92993400000023
+ },
+ "model_load_warm_cache_s": 0.8786070000001018,
+ "index_load_s": 0.02814459999990504,
+ "index": {
+  "n_images": 5000,
+  "embeddings_bytes": 10240128,
+  "metadata_bytes": 753438,
+  "full_build": {
+   "device": "cpu",
+   "batch_size": 16,
+   "model_load_s": 0.891,
+   "total_s": 592.063,
+   "encode_s": 463.703,
+   "images_per_s": 8.445,
+   "torch": "2.8.0+cpu",
+   "python": "3.11.17",
+   "platform": "Windows-10-10.0.26300-SP0"
+  }
+ },
+ "batch_size_experiment": [
+  {
+   "batch_size": 1,
+   "images": 128,
+   "seconds": 16.134991399999763,
+   "images_per_s": 7.933068994384582,
+   "ms_per_image": 126.05462031249814
+  },
+  {
+   "batch_size": 8,
+   "images": 128,
+   "seconds": 9.916196799999852,
+   "images_per_s": 12.908174634049407,
+   "ms_per_image": 77.47028749999885
+  },
+  {
+   "batch_size": 32,
+   "images": 128,
+   "seconds": 8.702960300000086,
+   "images_per_s": 14.707639192608834,
+   "ms_per_image": 67.99187734375067
+  },
+  {
+   "batch_size": 64,
+   "images": 128,
+   "seconds": 8.341580700000122,
+   "images_per_s": 15.344813483612059,
+   "ms_per_image": 65.16859921875096
+  }
+ ],
+ "repeated_query": {
+  "text_encoding": {
+   "mean_ms": 31.07056500005001,
+   "median_ms": 31.337350000057995,
+   "min_ms": 26.372100000116916,
+   "max_ms": 35.113100000216946,
+   "n": 40
+  },
+  "similarity_and_ranking": {
+   "mean_ms": 1.1795624999422216,
+   "median_ms": 1.137800000151401,
+   "min_ms": 0.9541999997964012,
+   "max_ms": 1.5690999998696498,
+   "n": 40
+  },
+  "end_to_end_search": {
+   "mean_ms": 32.40201249997199,
+   "median_ms": 32.60234999993372,
+   "min_ms": 27.62880000000223,
+   "max_ms": 36.37339999977485,
+   "n": 40
+  }
+ },
+ "similarity_scaling_synthetic": [
+  {
+   "n": 1000,
+   "matrix_mb": 2.048,
+   "mean_ms": 0.18719000004239206,
+   "median_ms": 0.17445000003135647,
+   "min_ms": 0.1403000001118926,
+   "max_ms": 0.3250999998272164
+  },
+  {
+   "n": 5000,
+   "matrix_mb": 10.24,
+   "mean_ms": 0.8672299998579547,
+   "median_ms": 0.7867499996336846,
+   "min_ms": 0.7332999998652667,
+   "max_ms": 1.2552000002870045
+  },
+  {
+   "n": 50000,
+   "matrix_mb": 102.4,
+   "mean_ms": 12.219949999916935,
+   "median_ms": 12.067449999904056,
+   "min_ms": 10.627199999817094,
+   "max_ms": 14.22969999975976
+  },
+  {
+   "n": 200000,
+   "matrix_mb": 409.6,
+   "mean_ms": 50.32442000001538,
+   "median_ms": 49.81214999997974,
+   "min_ms": 47.80849999997372,
+   "max_ms": 54.20400000002701
+  }
+ ]
+}

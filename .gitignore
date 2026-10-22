@@ -1,0 +1,26 @@
+.venv/
+.bootstrap/
+.python/
+.cache/
+.tools/
+.history/
+__pycache__/
+.ipynb_checkpoints/
+.env
+data/images/*
+!data/images/.gitkeep
+data/embeddings/
+data/indices/*/current.*.tmp
+data/models/
+data/annotations/
+data/downloads/
+data/evaluation_cache/
+.pytest_cache/
+
+# Private development and presentation material
+local/
+docs/presentation/
+~$*.pptx
+
+# Local downloads
+output/

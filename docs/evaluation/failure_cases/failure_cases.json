@@ -1,0 +1,903 @@
+[
+ {
+  "group": "small_objects",
+  "query": "a photo of a traffic light",
+  "sheet": "small_objects__a_photo_of_a_traffic_light.jpg",
+  "results": [
+   {
+    "rank": 1,
+    "path": "000000069138.jpg",
+    "score": 0.3366,
+    "coco_categories": [
+     "traffic light",
+     "truck"
+    ]
+   },
+   {
+    "rank": 2,
+    "path": "000000269942.jpg",
+    "score": 0.3226,
+    "coco_categories": [
+     "car",
+     "traffic light"
+    ]
+   },
+   {
+    "rank": 3,
+    "path": "000000531134.jpg",
+    "score": 0.3186,
+    "coco_categories": [
+     "bicycle",
+     "handbag",
+     "person",
+     "traffic light"
+    ]
+   },
+   {
+    "rank": 4,
+    "path": "000000110282.jpg",
+    "score": 0.3158,
+    "coco_categories": [
+     "traffic light"
+    ]
+   },
+   {
+    "rank": 5,
+    "path": "000000558558.jpg",
+    "score": 0.308,
+    "coco_categories": [
+     "car",
+     "traffic light"
+    ]
+   }
+  ]
+ },
+ {
+  "group": "small_objects",
+  "query": "a photo of a spoon",
+  "sheet": "small_objects__a_photo_of_a_spoon.jpg",
+  "results": [
+   {
+    "rank": 1,
+    "path": "000000129113.jpg",
+    "score": 0.3251,
+    "coco_categories": [
+     "dining table",
+     "spoon"
+    ]
+   },
+   {
+    "rank": 2,
+    "path": "000000375078.jpg",
+    "score": 0.2845,
+    "coco_categories": [
+     "bottle",
+     "vase"
+    ]
+   },
+   {
+    "rank": 3,
+    "path": "000000550322.jpg",
+    "score": 0.2784,
+    "coco_categories": [
+     "cup",
+     "dining table",
+     "scissors",
+     "spoon"
+    ]
+   },
+   {
+    "rank": 4,
+    "path": "000000196009.jpg",
+    "score": 0.2776,
+    "coco_categories": [
+     "carrot",
+     "spoon"
+    ]
+   },
+   {
+    "rank": 5,
+    "path": "000000521601.jpg",
+    "score": 0.2691,
+    "coco_categories": [
+     "bowl",
+     "donut"
+    ]
+   }
+  ]
+ },
+ {
+  "group": "complex_scene",
+  "query": "a dining table with a fork, a knife, a wine glass and a cake",
+  "sheet": "complex_scene__a_dining_table_with_a_fork_a_knife_a_wine_glass_an.jpg",
+  "results": [
+   {
+    "rank": 1,
+    "path": "000000002157.jpg",
+    "score": 0.318,
+    "coco_categories": [
+     "cake",
+     "cup",
+     "dining table",
+     "knife",
+     "wine glass"
+    ]
+   },
+   {
+    "rank": 2,
+    "path": "000000416885.jpg",
+    "score": 0.3144,
+    "coco_categories": [
+     "car",
+     "dining table",
+     "donut",
+     "fork",
+     "knife",
+     "sandwich",
+     "spoon",
+     "wine glass"
+    ]
+   },
+   {
+    "rank": 3,
+    "path": "000000541773.jpg",
+    "score": 0.307,
+    "coco_categories": [
+     "bottle",
+     "couch",
+     "dining table",
+     "person",
+     "wine glass"
+    ]
+   },
+   {
+    "rank": 4,
+    "path": "000000385029.jpg",
+    "score": 0.2949,
+    "coco_categories": [
+     "bottle",
+     "bowl",
+     "dining table",
+     "fork",
+     "person",
+     "pizza",
+     "spoon",
+     "wine glass"
+    ]
+   },
+   {
+    "rank": 5,
+    "path": "000000186980.jpg",
+    "score": 0.2945,
+    "coco_categories": [
+     "bowl",
+     "chair",
+     "dining table",
+     "knife",
+     "microwave",
+     "oven",
+     "refrigerator",
+     "sink",
+     "spoon",
+     "wine glass"
+    ]
+   }
+  ]
+ },
+ {
+  "group": "compositional",
+  "query": "a red car",
+  "sheet": "compositional__a_red_car.jpg",
+  "results": [
+   {
+    "rank": 1,
+    "path": "000000284725.jpg",
+    "score": 0.2708,
+    "coco_categories": [
+     "bus",
+     "car",
+     "person"
+    ]
+   },
+   {
+    "rank": 2,
+    "path": "000000041633.jpg",
+    "score": 0.2593,
+    "coco_categories": [
+     "car",
+     "truck"
+    ]
+   },
+   {
+    "rank": 3,
+    "path": "000000009769.jpg",
+    "score": 0.2583,
+    "coco_categories": [
+     "fire hydrant",
+     "person",
+     "truck"
+    ]
+   },
+   {
+    "rank": 4,
+    "path": "000000543043.jpg",
+    "score": 0.2576,
+    "coco_categories": [
+     "boat",
+     "bus",
+     "car"
+    ]
+   },
+   {
+    "rank": 5,
+    "path": "000000304180.jpg",
+    "score": 0.2566,
+    "coco_categories": [
+     "person",
+     "skateboard"
+    ]
+   }
+  ]
+ },
+ {
+  "group": "compositional",
+  "query": "a blue car",
+  "sheet": "compositional__a_blue_car.jpg",
+  "results": [
+   {
+    "rank": 1,
+    "path": "000000129135.jpg",
+    "score": 0.2768,
+    "coco_categories": [
+     "bench",
+     "train"
+    ]
+   },
+   {
+    "rank": 2,
+    "path": "000000565778.jpg",
+    "score": 0.2741,
+    "coco_categories": [
+     "person",
+     "traffic light",
+     "train"
+    ]
+   },
+   {
+    "rank": 3,
+    "path": "000000347544.jpg",
+    "score": 0.2738,
+    "coco_categories": [
+     "bus",
+     "truck"
+    ]
+   },
+   {
+    "rank": 4,
+    "path": "000000135410.jpg",
+    "score": 0.2733,
+    "coco_categories": [
+     "bicycle",
+     "car",
+     "motorcycle",
+     "parking meter",
+     "person"
+    ]
+   },
+   {
+    "rank": 5,
+    "path": "000000562448.jpg",
+    "score": 0.2711,
+    "coco_categories": [
+     "bus",
+     "person"
+    ]
+   }
+  ]
+ },
+ {
+  "group": "compositional",
+  "query": "a cat on top of a car",
+  "sheet": "compositional__a_cat_on_top_of_a_car.jpg",
+  "results": [
+   {
+    "rank": 1,
+    "path": "000000530099.jpg",
+    "score": 0.339,
+    "coco_categories": [
+     "car",
+     "cat"
+    ]
+   },
+   {
+    "rank": 2,
+    "path": "000000260925.jpg",
+    "score": 0.3386,
+    "coco_categories": [
+     "car",
+     "cat",
+     "person"
+    ]
+   },
+   {
+    "rank": 3,
+    "path": "000000023272.jpg",
+    "score": 0.3364,
+    "coco_categories": [
+     "car",
+     "cat"
+    ]
+   },
+   {
+    "rank": 4,
+    "path": "000000010363.jpg",
+    "score": 0.3222,
+    "coco_categories": [
+     "bicycle",
+     "bottle",
+     "car",
+     "cat"
+    ]
+   },
+   {
+    "rank": 5,
+    "path": "000000466156.jpg",
+    "score": 0.2955,
+    "coco_categories": [
+     "car",
+     "cat"
+    ]
+   }
+  ]
+ },
+ {
+  "group": "compositional",
+  "query": "a dog chasing a cat",
+  "sheet": "compositional__a_dog_chasing_a_cat.jpg",
+  "results": [
+   {
+    "rank": 1,
+    "path": "000000404484.jpg",
+    "score": 0.3163,
+    "coco_categories": [
+     "dog",
+     "person",
+     "potted plant",
+     "teddy bear",
+     "tv"
+    ]
+   },
+   {
+    "rank": 2,
+    "path": "000000030494.jpg",
+    "score": 0.3028,
+    "coco_categories": [
+     "dog",
+     "frisbee"
+    ]
+   },
+   {
+    "rank": 3,
+    "path": "000000172330.jpg",
+    "score": 0.2854,
+    "coco_categories": [
+     "car",
+     "cat"
+    ]
+   },
+   {
+    "rank": 4,
+    "path": "000000017029.jpg",
+    "score": 0.282,
+    "coco_categories": [
+     "car",
+     "dog",
+     "frisbee"
+    ]
+   },
+   {
+    "rank": 5,
+    "path": "000000575357.jpg",
+    "score": 0.2813,
+    "coco_categories": [
+     "dog",
+     "frisbee"
+    ]
+   }
+  ]
+ },
+ {
+  "group": "negation",
+  "query": "a street without any cars",
+  "sheet": "negation__a_street_without_any_cars.jpg",
+  "results": [
+   {
+    "rank": 1,
+    "path": "000000314251.jpg",
+    "score": 0.2989,
+    "coco_categories": [
+     "car",
+     "motorcycle",
+     "person"
+    ]
+   },
+   {
+    "rank": 2,
+    "path": "000000115946.jpg",
+    "score": 0.2905,
+    "coco_categories": [
+     "car",
+     "person",
+     "potted plant",
+     "traffic light"
+    ]
+   },
+   {
+    "rank": 3,
+    "path": "000000512564.jpg",
+    "score": 0.2831,
+    "coco_categories": [
+     "bus",
+     "car",
+     "person",
+     "traffic light",
+     "truck"
+    ]
+   },
+   {
+    "rank": 4,
+    "path": "000000350023.jpg",
+    "score": 0.28,
+    "coco_categories": [
+     "bicycle",
+     "bus",
+     "car",
+     "motorcycle",
+     "person",
+     "traffic light"
+    ]
+   },
+   {
+    "rank": 5,
+    "path": "000000226417.jpg",
+    "score": 0.2796,
+    "coco_categories": [
+     "backpack",
+     "bicycle",
+     "car",
+     "fire hydrant",
+     "handbag",
+     "motorcycle",
+     "person",
+     "traffic light"
+    ]
+   }
+  ]
+ },
+ {
+  "group": "counting",
+  "query": "exactly three dogs",
+  "sheet": "counting__exactly_three_dogs.jpg",
+  "results": [
+   {
+    "rank": 1,
+    "path": "000000372819.jpg",
+    "score": 0.2817,
+    "coco_categories": [
+     "bench",
+     "dining table",
+     "dog",
+     "person"
+    ]
+   },
+   {
+    "rank": 2,
+    "path": "000000236784.jpg",
+    "score": 0.2782,
+    "coco_categories": [
+     "couch",
+     "dog"
+    ]
+   },
+   {
+    "rank": 3,
+    "path": "000000318238.jpg",
+    "score": 0.2779,
+    "coco_categories": [
+     "bed",
+     "cat",
+     "dog"
+    ]
+   },
+   {
+    "rank": 4,
+    "path": "000000269113.jpg",
+    "score": 0.2764,
+    "coco_categories": [
+     "dog"
+    ]
+   },
+   {
+    "rank": 5,
+    "path": "000000089880.jpg",
+    "score": 0.276,
+    "coco_categories": [
+     "dog"
+    ]
+   }
+  ]
+ },
+ {
+  "group": "ambiguous",
+  "query": "a mouse",
+  "sheet": "ambiguous__a_mouse.jpg",
+  "results": [
+   {
+    "rank": 1,
+    "path": "000000015497.jpg",
+    "score": 0.277,
+    "coco_categories": [
+     "cat",
+     "couch",
+     "mouse"
+    ]
+   },
+   {
+    "rank": 2,
+    "path": "000000335658.jpg",
+    "score": 0.2759,
+    "coco_categories": [
+     "keyboard",
+     "mouse"
+    ]
+   },
+   {
+    "rank": 3,
+    "path": "000000416256.jpg",
+    "score": 0.2618,
+    "coco_categories": [
+     "cat",
+     "keyboard"
+    ]
+   },
+   {
+    "rank": 4,
+    "path": "000000372466.jpg",
+    "score": 0.2598,
+    "coco_categories": [
+     "chair",
+     "cup",
+     "keyboard",
+     "laptop",
+     "mouse"
+    ]
+   },
+   {
+    "rank": 5,
+    "path": "000000014831.jpg",
+    "score": 0.2587,
+    "coco_categories": [
+     "bed",
+     "cat"
+    ]
+   }
+  ]
+ },
+ {
+  "group": "ambiguous",
+  "query": "a bat",
+  "sheet": "ambiguous__a_bat.jpg",
+  "results": [
+   {
+    "rank": 1,
+    "path": "000000007888.jpg",
+    "score": 0.2533,
+    "coco_categories": [
+     "clock"
+    ]
+   },
+   {
+    "rank": 2,
+    "path": "000000191761.jpg",
+    "score": 0.2466,
+    "coco_categories": [
+     "banana",
+     "bowl",
+     "orange"
+    ]
+   },
+   {
+    "rank": 3,
+    "path": "000000530624.jpg",
+    "score": 0.24,
+    "coco_categories": [
+     "bed",
+     "dog"
+    ]
+   },
+   {
+    "rank": 4,
+    "path": "000000375078.jpg",
+    "score": 0.2389,
+    "coco_categories": [
+     "bottle",
+     "vase"
+    ]
+   },
+   {
+    "rank": 5,
+    "path": "000000366199.jpg",
+    "score": 0.2386,
+    "coco_categories": [
+     "bed",
+     "cat"
+    ]
+   }
+  ]
+ },
+ {
+  "group": "unusual_wording",
+  "query": "a four-legged animal that says moo",
+  "sheet": "unusual_wording__a_four_legged_animal_that_says_moo.jpg",
+  "results": [
+   {
+    "rank": 1,
+    "path": "000000229221.jpg",
+    "score": 0.2954,
+    "coco_categories": [
+     "cow"
+    ]
+   },
+   {
+    "rank": 2,
+    "path": "000000518213.jpg",
+    "score": 0.294,
+    "coco_categories": [
+     "cow"
+    ]
+   },
+   {
+    "rank": 3,
+    "path": "000000462904.jpg",
+    "score": 0.2919,
+    "coco_categories": [
+     "chair",
+     "dining table",
+     "horse",
+     "person",
+     "potted plant",
+     "umbrella"
+    ]
+   },
+   {
+    "rank": 4,
+    "path": "000000329447.jpg",
+    "score": 0.2892,
+    "coco_categories": [
+     "cow",
+     "dog"
+    ]
+   },
+   {
+    "rank": 5,
+    "path": "000000416758.jpg",
+    "score": 0.2888,
+    "coco_categories": [
+     "cow"
+    ]
+   }
+  ]
+ },
+ {
+  "group": "unusual_wording",
+  "query": "a bycicle",
+  "sheet": "unusual_wording__a_bycicle.jpg",
+  "results": [
+   {
+    "rank": 1,
+    "path": "000000210299.jpg",
+    "score": 0.3055,
+    "coco_categories": [
+     "bicycle",
+     "person"
+    ]
+   },
+   {
+    "rank": 2,
+    "path": "000000184611.jpg",
+    "score": 0.2975,
+    "coco_categories": [
+     "bicycle",
+     "car",
+     "handbag",
+     "person",
+     "suitcase"
+    ]
+   },
+   {
+    "rank": 3,
+    "path": "000000144333.jpg",
+    "score": 0.2965,
+    "coco_categories": [
+     "bicycle",
+     "car",
+     "cell phone",
+     "handbag",
+     "person"
+    ]
+   },
+   {
+    "rank": 4,
+    "path": "000000011149.jpg",
+    "score": 0.2964,
+    "coco_categories": [
+     "bicycle",
+     "motorcycle",
+     "person"
+    ]
+   },
+   {
+    "rank": 5,
+    "path": "000000370208.jpg",
+    "score": 0.2951,
+    "coco_categories": [
+     "bicycle",
+     "parking meter",
+     "person"
+    ]
+   }
+  ]
+ },
+ {
+  "group": "unusual_wording",
+  "query": "ein Hund auf einer Wiese",
+  "sheet": "unusual_wording__ein_hund_auf_einer_wiese.jpg",
+  "results": [
+   {
+    "rank": 1,
+    "path": "000000225184.jpg",
+    "score": 0.2761,
+    "coco_categories": [
+     "dog",
+     "sheep"
+    ]
+   },
+   {
+    "rank": 2,
+    "path": "000000145781.jpg",
+    "score": 0.2751,
+    "coco_categories": [
+     "bottle",
+     "dog"
+    ]
+   },
+   {
+    "rank": 3,
+    "path": "000000030494.jpg",
+    "score": 0.2744,
+    "coco_categories": [
+     "dog",
+     "frisbee"
+    ]
+   },
+   {
+    "rank": 4,
+    "path": "000000079229.jpg",
+    "score": 0.274,
+    "coco_categories": [
+     "dog",
+     "horse",
+     "person"
+    ]
+   },
+   {
+    "rank": 5,
+    "path": "000000361571.jpg",
+    "score": 0.2666,
+    "coco_categories": [
+     "dog"
+    ]
+   }
+  ]
+ },
+ {
+  "group": "similar_classes",
+  "query": "a photo of a sheep",
+  "sheet": "similar_classes__a_photo_of_a_sheep.jpg",
+  "results": [
+   {
+    "rank": 1,
+    "path": "000000046804.jpg",
+    "score": 0.3164,
+    "coco_categories": [
+     "sheep"
+    ]
+   },
+   {
+    "rank": 2,
+    "path": "000000022589.jpg",
+    "score": 0.3149,
+    "coco_categories": [
+     "sheep"
+    ]
+   },
+   {
+    "rank": 3,
+    "path": "000000012062.jpg",
+    "score": 0.3148,
+    "coco_categories": [
+     "sheep",
+     "sports ball"
+    ]
+   },
+   {
+    "rank": 4,
+    "path": "000000321887.jpg",
+    "score": 0.3138,
+    "coco_categories": [
+     "sheep"
+    ]
+   },
+   {
+    "rank": 5,
+    "path": "000000016502.jpg",
+    "score": 0.3129,
+    "coco_categories": [
+     "sheep"
+    ]
+   }
+  ]
+ },
+ {
+  "group": "similar_classes",
+  "query": "a photo of a cow",
+  "sheet": "similar_classes__a_photo_of_a_cow.jpg",
+  "results": [
+   {
+    "rank": 1,
+    "path": "000000462904.jpg",
+    "score": 0.3198,
+    "coco_categories": [
+     "chair",
+     "dining table",
+     "horse",
+     "person",
+     "potted plant",
+     "umbrella"
+    ]
+   },
+   {
+    "rank": 2,
+    "path": "000000229221.jpg",
+    "score": 0.3184,
+    "coco_categories": [
+     "cow"
+    ]
+   },
+   {
+    "rank": 3,
+    "path": "000000518213.jpg",
+    "score": 0.3107,
+    "coco_categories": [
+     "cow"
+    ]
+   },
+   {
+    "rank": 4,
+    "path": "000000133778.jpg",
+    "score": 0.3101,
+    "coco_categories": [
+     "cow"
+    ]
+   },
+   {
+    "rank": 5,
+    "path": "000000118594.jpg",
+    "score": 0.309,
+    "coco_categories": [
+     "cow"
+    ]
+   }
+  ]
+ }
+]
