@@ -117,4 +117,5 @@ Unter Windows steht Python unter `.\.venv\Scripts\python.exe`, unter Linux/macOS
 | `data/indices/` | Vorberechnete Suchindizes für alle 4 CLIP-Modelle und 2 ResNet-50-CNNs |
 | `data/splits/coco_15class_split.json` | 15-Klassen-Datensplit (`train2017` / `val2017`) |
 | `docs/REPORT.md` | Bericht zu Verfahren, Entscheidungen und Grenzen |
+| `docs/Machine_Vision_Projekt_3.pptx` | Projektpräsentation |
 | `docs/evaluation/` | Messwerte, Charts und ausgewählte Fehlerbeispiele |
